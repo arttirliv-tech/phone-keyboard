@@ -1,0 +1,10 @@
+Лицензии PhoneKeyboard Flasher 1.4.1
+
+Интерфейс и USB-транспорты PhoneKeyboard — MIT; ISP-протокол и проектные
+помощники CH573F/CH582F — GPL-2.0-only. В EXE встроены три образа прошивок.
+Исходники: PhoneKeyboard-flasher-1.4.1-sources.zip.
+Прошивка nRF52840 использует LGPL-2.1-or-later и компоненты MIT/BSD/Apache/
+Nordic/SEGGER; исходники: PhoneKeyboard-fw0.6-sources.zip.
+CH573F/CH582F используют SDK и BLE-компоненты WCH с оригинальными уведомлениями.
+Тексты лицензий: PhoneKeyboard-licenses.zip, опубликованный рядом с EXE.
+Драйверы и сторонние исполняемые утилиты в комплект не входят.

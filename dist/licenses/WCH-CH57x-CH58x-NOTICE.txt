@@ -1,0 +1,19 @@
+/********************************** (C) COPYRIGHT ******************************
+ * File Name         : CH57xBLE_LIB.H
+ * Author            : WCH
+ * Version           : V2.20
+ * Date              : 2024/01/02
+ * Description       : head file
+ * Copyright (c) 2021 Nanjing Qinheng Microelectronics Co., Ltd.
+ * Attention: This software (modified or not) and binary are used for
+ * microcontroller manufactured by Nanjing Qinheng Microelectronics.
+ *******************************************************************************/
+
+/********************************** (C) COPYRIGHT ******************************
+ * File Name         : CH58xBLE_LIB.H
+ * Author            : WCH
+ * Version           : V1.50
+ * Date              : 2022/08/31
+ * Description       : head file
+ * Copyright (c) 2021 Nanjing Qinheng Microelectronics Co., Ltd.
+ *******************************************************************************/

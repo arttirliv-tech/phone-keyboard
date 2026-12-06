@@ -1,0 +1,14 @@
+{
+  "platform": "ch582f",
+  "firmwareVersion": "0.5.0-ch582f.2",
+  "protocol": 4,
+  "binarySHA256": "6BA5F1B95871DFAF720ED8FAC5B767A2193F93D2BF76AD71E4AD1E099F44F8F0",
+  "applicationStart": "0x00000000",
+  "applicationMaxExclusive": "0x00070000",
+  "usbVid": "1A86",
+  "usbPid": "8040",
+  "usbProduct": "PhoneKeyboard CH582F",
+  "ramBytes": 32768,
+  "stackReserveBytes": 4096,
+  "bleClock": "HSE timer, LSI RTC; sleep disabled"
+}

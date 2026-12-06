@@ -1,0 +1,14 @@
+{
+  "platform": "ch573f",
+  "firmwareVersion": "0.5.0-ch573f.1",
+  "protocol": 4,
+  "binarySHA256": "295CE8899AE0F206349B78139DC8F1FA14DEE5CF99749F297D1531F7578BAFAF",
+  "applicationStart": "0x00000000",
+  "applicationMaxExclusive": "0x00070000",
+  "usbVid": "1A86",
+  "usbPid": "8040",
+  "usbProduct": "PhoneKeyboard CH573F",
+  "ramBytes": 18432,
+  "stackReserveBytes": 2048,
+  "bleClock": "HSE timer, LSI RTC; sleep disabled"
+}

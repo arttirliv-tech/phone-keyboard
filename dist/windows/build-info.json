@@ -1,0 +1,33 @@
+{
+  "flasherVersion": "1.4.1",
+  "platforms": {
+    "nrf52840": {
+      "sha256": "D1D81FB8C84244C63BF05AE75B3DE107FE5A71B80AC9BB982BCB99CBB7E5831F",
+      "firmware": "0.6"
+    },
+    "ch573f": {
+      "firmware": "0.5.0-ch573f.1",
+      "helperSHA256": "CBC6A4B188AD9A76FD8AB3DD75C3B2CF48DE1898CDBF13739AE85AC130E9013D",
+      "sha256": "295CE8899AE0F206349B78139DC8F1FA14DEE5CF99749F297D1531F7578BAFAF"
+    },
+    "ch582f": {
+      "firmware": "0.5.0-ch582f.2",
+      "helperSHA256": "634538903BE9DBFE949014C4BB5BDFC1B534B0F5FA044C6CD89951A9E05D0074",
+      "sha256": "6BA5F1B95871DFAF720ED8FAC5B767A2193F93D2BF76AD71E4AD1E099F44F8F0"
+    }
+  },
+  "bundledThirdPartyTools": false,
+  "bundledDrivers": false,
+  "usb": {
+    "ch375": {
+      "service": "CH375_A64",
+      "driverVersions": [
+        "3.3.2022.08",
+        "3.6.2026.04"
+      ],
+      "api": "DeviceIoControl",
+      "vendorDll": false
+    },
+    "winusb": "Windows 10/11 x64"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "applicationId": "com.phonekeyboard.app",
+  "versionName": "1.9.4",
+  "versionCode": 35,
+  "minSdk": 23,
+  "apk": "PhoneKeyboard-v1.9.4-build35.apk",
+  "size": 155865,
+  "sha256": "76c4b96958d204486e1c52f5f0be51fe47fc2ff7306ae017fccd2b3ca39705c3",
+  "certificateSha256": "a9fe8bae7826e06aaee6298903b3c1650718478f67dd790fcda182413cbaca89",
+  "repository": "arttirliv-tech/phone-keyboard",
+  "releaseTag": "v1.4.1-android-build35",
+  "releaseUrl": "https://github.com/arttirliv-tech/phone-keyboard/releases/tag/v1.4.1-android-build35"
+}
