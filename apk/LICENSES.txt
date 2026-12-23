@@ -1,0 +1,6 @@
+# Лицензии Android-приложения PhoneKeyboard
+
+Собственный код распространяется под MIT; см. LICENSE в корне проекта.
+APK использует API Android без сторонних библиотек времени выполнения.
+JUnit, Robolectric и org.json нужны только для тестов и в APK
+не входят. Новые версии: GitHub Releases проекта.

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0F283F</item>
+        <item name="android:alertDialogTheme">@style/SunnyDialogTheme</item>
+        <item name="android:colorControlHighlight">#66FFE478</item>
+        <item name="android:dropDownListViewStyle">@style/SunnyDropDownList</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#102F3B</item>
+        <item name="android:navigationBarColor">#102F3B</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">#102F3B</item>
+    </style>
+    <style name="SunnyPopupTheme" parent="AppTheme">
+        <item name="android:textColorPrimary">#0F283F</item>
+        <item name="android:textColorSecondary">#0F283F</item>
+        <item name="android:colorControlHighlight">#66FFE478</item>
+        <item name="android:dropDownListViewStyle">@style/SunnyDropDownList</item>
+    </style>
+    <style name="SunnyDropDownList" parent="android:style/Widget.Material.ListView.DropDown">
+        <item name="android:listSelector">@drawable/sunny_list_selector</item>
+        <item name="android:drawSelectorOnTop">false</item>
+        <item name="android:cacheColorHint">@color/sunny_list_background</item>
+    </style>
+    <style name="SunnyDialogTheme" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0F283F</item>
+        <item name="android:colorControlActivated">#0F283F</item>
+        <item name="android:colorControlHighlight">#66FFD530</item>
+        <item name="android:textColorPrimary">#0F283F</item>
+        <item name="android:textColorSecondary">#6F6039</item>
+        <item name="android:colorBackground">#FFFAE9</item>
+        <item name="android:colorBackgroundFloating">#FFFAE9</item>
+        <item name="android:windowBackground">@drawable/dialog_sunny_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

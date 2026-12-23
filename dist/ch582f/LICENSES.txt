@@ -1,0 +1,6 @@
+# Лицензии прошивки CH582F
+
+Собственный код PhoneKeyboard — MIT. Стартовый код и драйверы сохраняют
+уведомления SDK WCH; библиотека BLE — бинарная зависимость на условиях WCH.
+Полные тексты: ../licenses/README.md. Условия и происхождение компонентов:
+../licenses/WCH-CH57x-CH58x-NOTICE.txt и ../licenses/THIRD-PARTY.md.

@@ -1,0 +1,20 @@
+Исходники PhoneKeyboard nRF52840 0.6, протокол 4
+
+Архив содержит скетч, вариант платы, ядро Adafruit nRF52 1.7.0 и лицензии.
+Adafruit_nRFCrypto и libnrf_cc310 исключены. В Bluefruit52Lib/BLESecurity.h
+и .cpp условие NRF_CRYPTOCELL дополнено PHONEKEYBOARD_DISABLE_CRYPTOCELL;
+скрипт сборки устанавливает этот макрос для PIN/MITM Legacy Pairing.
+
+1. Разместите adafruit-nrf52-core-1.7.0 в .tools/sketchbook/hardware/adafruit/nrf52
+   либо положите архив исходников в dist/.
+2. Установите Arduino CLI в .tools/arduino-cli/arduino-cli.exe,
+   GCC Arm 9-2019-q4 в .tools/arm-gcc/gcc-arm-none-eabi-9-2019-q4-major-win32,
+   CMSIS 5.7.0 в .tools/CMSIS/ARM.CMSIS.5.7.0 и Python для uf2conv.py.
+   Инструменты Arduino CLI, включая ctags, разместите в .tools/arduino-data.
+3. Измените исходники ядра или скетча и выполните scripts/build.ps1.
+   Результат — UF2/HEX в dist/; link map проверяется на CryptoCell/nRFCrypto.
+
+Область приложения начинается с 0x26000. SoftDevice S140 6.1.1 и загрузчик
+nice!nano нужны на плате и не входят в архив; пустой чип подготовьте через SWD.
+MIT-код допускает изменение, пересборку и обратную разработку для отладки
+модификаций LGPL-компонентов. Тексты и уведомления находятся в licenses/.

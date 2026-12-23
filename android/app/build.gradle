@@ -1,0 +1,54 @@
+plugins { id 'com.android.application' }
+
+def versions = new Properties()
+rootProject.file('version.properties').withInputStream { versions.load(it) }
+def appNameVersion = versions.getProperty('versionName')
+def appBuild = (project.findProperty('appVersionCode') ?: versions.getProperty('nextBuild')).toInteger()
+def configuredKeystore = project.findProperty('phonekeyboardKeystore')
+def signingKeystore = rootProject.file(configuredKeystore ?: '../signing/phonekeyboard-debug.keystore')
+if (!configuredKeystore && !signingKeystore.isFile()) {
+    def sharedKeystore = rootProject.file('../../WiFiKeyboard/signing/phonekeyboard-debug.keystore')
+    if (sharedKeystore.isFile()) signingKeystore = sharedKeystore
+}
+
+android {
+    namespace 'com.phonekeyboard.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.phonekeyboard.app'
+        minSdk 23
+        targetSdk 35
+        versionCode appBuild
+        versionName appNameVersion
+        buildConfigField 'String', 'DISPLAY_VERSION', '"' + appNameVersion + ' · сборка ' + appBuild + '"'
+    }
+    buildFeatures { buildConfig true }
+    testOptions { unitTests.includeAndroidResources = true }
+    signingConfigs {
+        debug {
+            storeFile signingKeystore
+            storePassword 'android'
+            keyAlias 'androiddebugkey'
+            keyPassword 'android'
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.debug }
+        release {
+            // Keep the existing installed app's certificate. The build type controls debuggability.
+            signingConfig signingConfigs.debug
+            debuggable false
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+    testImplementation 'org.robolectric:robolectric:4.14.1'
+}

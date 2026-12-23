@@ -1,0 +1,14 @@
+{
+  "board": "ProMicro NRF52840 / nice!nano compatible",
+  "firmwareVersion": "0.6",
+  "protocol": 4,
+  "bootloader": "UF2 0.6.0",
+  "softdevice": "S140 6.1.1",
+  "core": "Adafruit nRF52 1.7.0",
+  "applicationStart": "0x26000",
+  "applicationEndExclusive": "0x43000",
+  "uf2SHA256": "D1D81FB8C84244C63BF05AE75B3DE107FE5A71B80AC9BB982BCB99CBB7E5831F",
+  "verification": "Hardware tests on nice!nano passed: UF2 0.6.0/S140 6.1.1, USB status parserTest=1/securityTest=1/planTest=1, owner binding preserved, phone BLE pairing and input confirmed by the operator. WinUSB flasher flashed CH573F and CH582F with two full verifications and DataFlash preserved.",
+  "cryptoCell": false,
+  "corePatch": "PHONEKEYBOARD_DISABLE_CRYPTOCELL"
+}

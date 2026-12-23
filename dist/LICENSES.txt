@@ -1,0 +1,6 @@
+Лицензии прошивки nRF52840 0.6
+
+Adafruit nRF52 core 1.7.0: LGPL-2.1-or-later; компоненты MIT, BSD,
+Apache-2.0, Nordic и SEGGER. Полные тексты: licenses/README.md.
+Исходники и инструкция пересборки: PhoneKeyboard-fw0.6-sources.zip.
+SoftDevice и UF2-загрузчик в образ не включены.
